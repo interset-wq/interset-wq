@@ -4,7 +4,7 @@ A civil engineering student passionate about building things with code. I love e
 
 ## Tech Stack
 
-![skills](https://skillicons.dev/icons?i=python,js,c,cpp,nodejs,django,express,react,vue,fastapi,flask,postgres,mongodb,linux,git,vscode,supabase,vercel)
+![skills](https://skillicons.dev/icons?i=python,ts,js,c,nodejs,django,express,react,vue,fastapi,next,postgres,mongodb,linux,git,vscode,supabase,vercel)
 
 ## GitHub Activity
 
