@@ -4,7 +4,7 @@ A civil engineering student passionate about building things with code. I love e
 
 ## Tech Stack
 
-![skills](https://skillicons.dev/icons?i=python,ts,js,c,nodejs,django,express,react,vue,fastapi,next,postgres,mongodb,linux,git,vscode,supabase,vercel)
+![skills](https://skillicons.dev/icons?i=python,ts,js,nodejs,fastapi,express,react,vue,next,django,postgres,mongodb,c,linux,git,vscode,supabase,vercel)
 
 ## GitHub Activity
 
@@ -20,20 +20,11 @@ A civil engineering student passionate about building things with code. I love e
   <img src="./profile/streak.svg" width="480">
 </p>
 
-## Featured Project
-
-<p align="center">
-  <a href="https://github.com/interset-wq/github_star_list">
-    <img src="./profile/pin-github-star-list.svg">
-  </a>
-</p>
-
 ## What I'm Working On
 
 - **NLP** — Learning natural language processing with Python
-- **React Native** — Building mobile apps with Expo
-- **Backend** — REST APIs with FastAPI, Flask, and Express
-- **Tools** — PDF utilities, static site generators, and more
+- **Frontend** — Building mobile apps with Expo and building websites with Next
+- **Backend** — REST APIs with FastAPI and Express
 
 ## Let's Connect
 
